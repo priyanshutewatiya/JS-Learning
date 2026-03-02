@@ -1,0 +1,11 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    height:80px;
+    width: 80px;
+    border: 2px solid black;
+    margin: 20px;
+}
